@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-24T02:59:13.888Z",
-  "asOfDate": "2026-12-24",
+  "generatedAt": "2026-12-25T02:51:55.467Z",
+  "asOfDate": "2026-12-25",
   "fredAccess": "public-csv",
   "series": {
     "y2": {
@@ -2096,7 +2096,7 @@
           "value": 4.85
         }
       ],
-      "ageDays": 2
+      "ageDays": 3
     },
     "y5": {
       "value": 4.86,
@@ -4190,7 +4190,7 @@
           "value": 4.86
         }
       ],
-      "ageDays": 2
+      "ageDays": 3
     },
     "y10": {
       "value": 5.02,
@@ -6284,7 +6284,7 @@
           "value": 5.02
         }
       ],
-      "ageDays": 2
+      "ageDays": 3
     },
     "y30": {
       "value": 5.41,
@@ -8378,7 +8378,7 @@
           "value": 5.41
         }
       ],
-      "ageDays": 2
+      "ageDays": 3
     },
     "y3m": {
       "value": 4.45,
@@ -8552,7 +8552,7 @@
           "value": 4.45
         }
       ],
-      "ageDays": 2
+      "ageDays": 3
     },
     "tips10y": {
       "value": 2.86,
@@ -10646,7 +10646,7 @@
           "value": 2.86
         }
       ],
-      "ageDays": 2
+      "ageDays": 3
     },
     "tips5y": {
       "value": 2.7,
@@ -10820,11 +10820,11 @@
           "value": 2.7
         }
       ],
-      "ageDays": 2
+      "ageDays": 3
     },
     "bei10y": {
       "value": 2.17,
-      "asOf": "2026-12-23",
+      "asOf": "2026-12-24",
       "source": "fred:T10YIE",
       "sourceUrl": "https://fred.stlouisfed.org/series/T10YIE",
       "unit": "pct",
@@ -10833,10 +10833,6 @@
       "periodDated": false,
       "label": "10y breakeven",
       "history": [
-        {
-          "date": "2024-11-22",
-          "value": 2.34
-        },
         {
           "date": "2024-11-25",
           "value": 2.29
@@ -12912,13 +12908,17 @@
         {
           "date": "2026-12-23",
           "value": 2.17
+        },
+        {
+          "date": "2026-12-24",
+          "value": 2.17
         }
       ],
       "ageDays": 1
     },
     "bei5y5y": {
-      "value": 2.16,
-      "asOf": "2026-12-23",
+      "value": 2.18,
+      "asOf": "2026-12-24",
       "source": "fred:T5YIFR",
       "sourceUrl": "https://fred.stlouisfed.org/series/T5YIFR",
       "unit": "pct",
@@ -12927,10 +12927,6 @@
       "periodDated": false,
       "label": "5y5y forward breakeven",
       "history": [
-        {
-          "date": "2024-11-22",
-          "value": 2.25
-        },
         {
           "date": "2024-11-25",
           "value": 2.23
@@ -15006,6 +15002,10 @@
         {
           "date": "2026-12-23",
           "value": 2.16
+        },
+        {
+          "date": "2026-12-24",
+          "value": 2.18
         }
       ],
       "ageDays": 1
@@ -15182,7 +15182,7 @@
           "value": 4.14
         }
       ],
-      "ageDays": 2
+      "ageDays": 3
     },
     "iorb": {
       "value": 4.15,
@@ -15356,7 +15356,7 @@
           "value": 4.15
         }
       ],
-      "ageDays": -4
+      "ageDays": -3
     },
     "kimWright10y": {
       "value": 87.79,
@@ -17450,7 +17450,7 @@
           "value": 87.79
         }
       ],
-      "ageDays": 6
+      "ageDays": 7
     },
     "reserves": {
       "value": 2.9957,
@@ -17624,7 +17624,7 @@
           "value": 2.9957
         }
       ],
-      "ageDays": 8
+      "ageDays": 9
     },
     "tga": {
       "value": 849.676,
@@ -17798,11 +17798,11 @@
           "value": 849.676
         }
       ],
-      "ageDays": 8
+      "ageDays": 9
     },
     "onRrp": {
-      "value": 1.415,
-      "asOf": "2026-12-23",
+      "value": 0.85,
+      "asOf": "2026-12-24",
       "source": "fred:RRPONTSYD",
       "sourceUrl": "https://fred.stlouisfed.org/series/RRPONTSYD",
       "unit": "usd_bn",
@@ -17811,10 +17811,6 @@
       "periodDated": false,
       "label": "ON RRP take-up",
       "history": [
-        {
-          "date": "2026-10-27",
-          "value": 0.226
-        },
         {
           "date": "2026-10-28",
           "value": 0.176
@@ -17970,13 +17966,17 @@
         {
           "date": "2026-12-23",
           "value": 1.415
+        },
+        {
+          "date": "2026-12-24",
+          "value": 0.85
         }
       ],
       "ageDays": 1
     },
     "igOas": {
-      "value": 97,
-      "asOf": "2026-12-22",
+      "value": 96,
+      "asOf": "2026-12-23",
       "source": "fred:BAMLC0A0CM",
       "sourceUrl": "https://fred.stlouisfed.org/series/BAMLC0A0CM",
       "unit": "bp",
@@ -17985,10 +17985,6 @@
       "periodDated": false,
       "label": "ICE BofA IG OAS",
       "history": [
-        {
-          "date": "2026-10-28",
-          "value": 86
-        },
         {
           "date": "2026-10-29",
           "value": 89
@@ -18144,13 +18140,17 @@
         {
           "date": "2026-12-22",
           "value": 97
+        },
+        {
+          "date": "2026-12-23",
+          "value": 96
         }
       ],
       "ageDays": 2
     },
     "hyOas": {
-      "value": 358,
-      "asOf": "2026-12-22",
+      "value": 355,
+      "asOf": "2026-12-23",
       "source": "fred:BAMLH0A0HYM2",
       "sourceUrl": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2",
       "unit": "bp",
@@ -18159,10 +18159,6 @@
       "periodDated": false,
       "label": "ICE BofA HY OAS",
       "history": [
-        {
-          "date": "2026-10-28",
-          "value": 314
-        },
         {
           "date": "2026-10-29",
           "value": 326
@@ -18318,13 +18314,17 @@
         {
           "date": "2026-12-22",
           "value": 358
+        },
+        {
+          "date": "2026-12-23",
+          "value": 355
         }
       ],
       "ageDays": 2
     },
     "bbOas": {
-      "value": 211,
-      "asOf": "2026-12-22",
+      "value": 208,
+      "asOf": "2026-12-23",
       "source": "fred:BAMLH0A1HYBB",
       "sourceUrl": "https://fred.stlouisfed.org/series/BAMLH0A1HYBB",
       "unit": "bp",
@@ -18333,10 +18333,6 @@
       "periodDated": false,
       "label": "ICE BofA BB OAS",
       "history": [
-        {
-          "date": "2026-10-28",
-          "value": 184
-        },
         {
           "date": "2026-10-29",
           "value": 194
@@ -18492,13 +18488,17 @@
         {
           "date": "2026-12-22",
           "value": 211
+        },
+        {
+          "date": "2026-12-23",
+          "value": 208
         }
       ],
       "ageDays": 2
     },
     "cccOas": {
-      "value": 1341,
-      "asOf": "2026-12-22",
+      "value": 1332,
+      "asOf": "2026-12-23",
       "source": "fred:BAMLH0A3HYC",
       "sourceUrl": "https://fred.stlouisfed.org/series/BAMLH0A3HYC",
       "unit": "bp",
@@ -18507,10 +18507,6 @@
       "periodDated": false,
       "label": "ICE BofA CCC & lower OAS",
       "history": [
-        {
-          "date": "2026-10-28",
-          "value": 1307
-        },
         {
           "date": "2026-10-29",
           "value": 1325
@@ -18666,13 +18662,17 @@
         {
           "date": "2026-12-22",
           "value": 1341
+        },
+        {
+          "date": "2026-12-23",
+          "value": 1332
         }
       ],
       "ageDays": 2
     },
     "igYield": {
       "value": 5.97,
-      "asOf": "2026-12-22",
+      "asOf": "2026-12-23",
       "source": "fred:BAMLC0A0CMEY",
       "sourceUrl": "https://fred.stlouisfed.org/series/BAMLC0A0CMEY",
       "unit": "pct",
@@ -18681,10 +18681,6 @@
       "periodDated": false,
       "label": "IG effective yield",
       "history": [
-        {
-          "date": "2026-10-28",
-          "value": 5.83
-        },
         {
           "date": "2026-10-29",
           "value": 5.79
@@ -18840,13 +18836,17 @@
         {
           "date": "2026-12-22",
           "value": 5.97
+        },
+        {
+          "date": "2026-12-23",
+          "value": 5.97
         }
       ],
       "ageDays": 2
     },
     "hyYield": {
-      "value": 8.41,
-      "asOf": "2026-12-22",
+      "value": 8.39,
+      "asOf": "2026-12-23",
       "source": "fred:BAMLH0A0HYM2EY",
       "sourceUrl": "https://fred.stlouisfed.org/series/BAMLH0A0HYM2EY",
       "unit": "pct",
@@ -18855,10 +18855,6 @@
       "periodDated": false,
       "label": "HY effective yield",
       "history": [
-        {
-          "date": "2026-10-28",
-          "value": 7.94
-        },
         {
           "date": "2026-10-29",
           "value": 7.99
@@ -19014,13 +19010,17 @@
         {
           "date": "2026-12-22",
           "value": 8.41
+        },
+        {
+          "date": "2026-12-23",
+          "value": 8.39
         }
       ],
       "ageDays": 2
     },
     "mortgage30y": {
-      "value": 7.15,
-      "asOf": "2026-12-17",
+      "value": 7.21,
+      "asOf": "2026-12-24",
       "source": "fred:MORTGAGE30US",
       "sourceUrl": "https://fred.stlouisfed.org/series/MORTGAGE30US",
       "unit": "pct",
@@ -19029,10 +19029,6 @@
       "periodDated": false,
       "label": "Freddie Mac 30y fixed (PMMS)",
       "history": [
-        {
-          "date": "2026-03-19",
-          "value": 6.22
-        },
         {
           "date": "2026-03-26",
           "value": 6.38
@@ -19188,13 +19184,17 @@
         {
           "date": "2026-12-17",
           "value": 7.15
+        },
+        {
+          "date": "2026-12-24",
+          "value": 7.21
         }
       ],
-      "ageDays": 7
+      "ageDays": 1
     },
     "vix": {
-      "value": 17.35,
-      "asOf": "2026-12-22",
+      "value": 15.68,
+      "asOf": "2026-12-23",
       "source": "fred:VIXCLS",
       "sourceUrl": "https://fred.stlouisfed.org/series/VIXCLS",
       "unit": "index",
@@ -19203,10 +19203,6 @@
       "periodDated": false,
       "label": "CBOE VIX",
       "history": [
-        {
-          "date": "2026-10-28",
-          "value": 16.91
-        },
         {
           "date": "2026-10-29",
           "value": 17.2
@@ -19362,6 +19358,10 @@
         {
           "date": "2026-12-22",
           "value": 17.35
+        },
+        {
+          "date": "2026-12-23",
+          "value": 15.68
         }
       ],
       "ageDays": 2
@@ -19538,7 +19538,7 @@
           "value": 131.71
         }
       ],
-      "ageDays": 53
+      "ageDays": 54
     },
     "coreCpiIndex": {
       "value": 340.732,
@@ -19712,7 +19712,7 @@
           "value": 340.732
         }
       ],
-      "ageDays": 53
+      "ageDays": 54
     },
     "payrolls": {
       "value": 159209,
@@ -19886,7 +19886,7 @@
           "value": 159209
         }
       ],
-      "ageDays": 53
+      "ageDays": 54
     },
     "unemployment": {
       "value": 4,
@@ -20060,7 +20060,7 @@
           "value": 4
         }
       ],
-      "ageDays": 53
+      "ageDays": 54
     },
     "sahm": {
       "value": -0.03,
@@ -20234,11 +20234,11 @@
           "value": -0.03
         }
       ],
-      "ageDays": 53
+      "ageDays": 54
     },
     "claims4wk": {
-      "value": 187000,
-      "asOf": "2026-12-12",
+      "value": 184500,
+      "asOf": "2026-12-19",
       "source": "fred:IC4WSA",
       "sourceUrl": "https://fred.stlouisfed.org/series/IC4WSA",
       "unit": "count",
@@ -20247,10 +20247,6 @@
       "periodDated": false,
       "label": "Initial claims, 4-week average",
       "history": [
-        {
-          "date": "2026-03-14",
-          "value": 210750
-        },
         {
           "date": "2026-03-21",
           "value": 210750
@@ -20406,9 +20402,13 @@
         {
           "date": "2026-12-12",
           "value": 187000
+        },
+        {
+          "date": "2026-12-19",
+          "value": 184500
         }
       ],
-      "ageDays": 12
+      "ageDays": 6
     },
     "wti": {
       "value": 86.64,
@@ -20582,7 +20582,7 @@
           "value": 86.64
         }
       ],
-      "ageDays": 2
+      "ageDays": 3
     },
     "nominalGdp": {
       "value": 33.0678,
@@ -20656,7 +20656,7 @@
           "value": 33.0678
         }
       ],
-      "ageDays": 176
+      "ageDays": 177
     },
     "netInterestAnnual": {
       "value": 1.3288,
@@ -20730,7 +20730,7 @@
           "value": 1.3288
         }
       ],
-      "ageDays": 176
+      "ageDays": 177
     },
     "usdjpy": {
       "value": 161.67,
@@ -20904,11 +20904,11 @@
           "value": 161.67
         }
       ],
-      "ageDays": 6
+      "ageDays": 7
     },
     "sofr": {
-      "value": 4.17,
-      "asOf": "2026-12-22",
+      "value": 4.19,
+      "asOf": "2026-12-23",
       "source": "nyfed:reference-rates",
       "sourceUrl": "https://www.newyorkfed.org/markets/reference-rates/sofr",
       "unit": "pct",
@@ -20918,8 +20918,8 @@
       "ageDays": 2
     },
     "sofrP99": {
-      "value": 4.25,
-      "asOf": "2026-12-22",
+      "value": 4.27,
+      "asOf": "2026-12-23",
       "source": "nyfed:reference-rates",
       "sourceUrl": "https://www.newyorkfed.org/markets/reference-rates/sofr",
       "unit": "pct",
@@ -20930,7 +20930,7 @@
     },
     "sofrP1": {
       "value": 4.12,
-      "asOf": "2026-12-22",
+      "asOf": "2026-12-23",
       "source": "nyfed:reference-rates",
       "sourceUrl": "https://www.newyorkfed.org/markets/reference-rates/sofr",
       "unit": "pct",
@@ -20940,8 +20940,8 @@
       "ageDays": 2
     },
     "sofrVolume": {
-      "value": 3255,
-      "asOf": "2026-12-22",
+      "value": 3241,
+      "asOf": "2026-12-23",
       "source": "nyfed:reference-rates",
       "sourceUrl": "https://www.newyorkfed.org/markets/reference-rates/sofr",
       "unit": "usd_bn",
@@ -20951,8 +20951,8 @@
       "ageDays": 2
     },
     "tgcr": {
-      "value": 4.15,
-      "asOf": "2026-12-22",
+      "value": 4.17,
+      "asOf": "2026-12-23",
       "source": "nyfed:reference-rates",
       "sourceUrl": "https://www.newyorkfed.org/markets/reference-rates/sofr",
       "unit": "pct",
@@ -20962,8 +20962,8 @@
       "ageDays": 2
     },
     "bgcr": {
-      "value": 4.15,
-      "asOf": "2026-12-22",
+      "value": 4.17,
+      "asOf": "2026-12-23",
       "source": "nyfed:reference-rates",
       "sourceUrl": "https://www.newyorkfed.org/markets/reference-rates/sofr",
       "unit": "pct",
@@ -20973,8 +20973,8 @@
       "ageDays": 2
     },
     "debtHeldByPublic": {
-      "value": 33.0585,
-      "asOf": "2026-12-22",
+      "value": 33.0537,
+      "asOf": "2026-12-23",
       "source": "fiscaldata:debt_to_penny",
       "sourceUrl": "https://fiscaldata.treasury.gov/datasets/debt-to-the-penny/",
       "unit": "usd_tn",
@@ -20984,8 +20984,8 @@
       "ageDays": 2
     },
     "tgaDaily": {
-      "value": 905.77,
-      "asOf": "2026-12-22",
+      "value": 872.52,
+      "asOf": "2026-12-23",
       "source": "fiscaldata:operating_cash_balance",
       "sourceUrl": "https://fiscaldata.treasury.gov/datasets/daily-treasury-statement/",
       "unit": "usd_bn",
@@ -21003,7 +21003,7 @@
       "staleAfterDays": 75,
       "periodDated": true,
       "label": "Core PCE 3m annualised",
-      "ageDays": 53
+      "ageDays": 54
     },
     "corePceYoY": {
       "value": 3.4131,
@@ -21014,7 +21014,7 @@
       "staleAfterDays": 75,
       "periodDated": true,
       "label": "Core PCE y/y",
-      "ageDays": 53
+      "ageDays": 54
     },
     "nfpChange": {
       "value": -6,
@@ -21025,7 +21025,7 @@
       "staleAfterDays": 70,
       "periodDated": true,
       "label": "Monthly payroll change",
-      "ageDays": 53
+      "ageDays": 54
     },
     "nfp3mAvg": {
       "value": 47,
@@ -21036,7 +21036,7 @@
       "staleAfterDays": 70,
       "periodDated": true,
       "label": "Payroll change, 3m average",
-      "ageDays": 53
+      "ageDays": 54
     },
     "nominalGrowthYoY": {
       "value": 6.0528,
@@ -21047,10 +21047,10 @@
       "staleAfterDays": 220,
       "periodDated": true,
       "label": "Nominal GDP growth y/y",
-      "ageDays": 176
+      "ageDays": 177
     },
     "effectiveDebtRate": {
-      "value": 4.0195,
+      "value": 4.0201,
       "asOf": "2026-07-01",
       "source": "derived(netInterestAnnual+debtHeldByPublic)",
       "unit": "pct",
@@ -21058,11 +21058,11 @@
       "staleAfterDays": 220,
       "periodDated": true,
       "label": "Effective rate on debt held by the public",
-      "ageDays": 176
+      "ageDays": 177
     },
     "sofrMinusIorb": {
-      "value": 2,
-      "asOf": "2026-12-22",
+      "value": 4,
+      "asOf": "2026-12-23",
       "source": "derived(sofr+iorb)",
       "unit": "bp",
       "tag": "E",
@@ -21073,7 +21073,7 @@
     },
     "sofrTailWidth": {
       "value": 8,
-      "asOf": "2026-12-22",
+      "asOf": "2026-12-23",
       "source": "derived(sofrP99+sofr)",
       "unit": "bp",
       "tag": "E",
@@ -21083,8 +21083,8 @@
       "ageDays": 2
     },
     "cccMinusBb": {
-      "value": 1130,
-      "asOf": "2026-12-22",
+      "value": 1124,
+      "asOf": "2026-12-23",
       "source": "derived(cccOas+bbOas)",
       "unit": "bp",
       "tag": "E",
@@ -21102,7 +21102,7 @@
       "staleAfterDays": 75,
       "periodDated": true,
       "label": "Real fed funds (EFFR less core PCE y/y)",
-      "ageDays": 2
+      "ageDays": 3
     }
   },
   "auctions": [],
