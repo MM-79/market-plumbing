@@ -1,7 +1,7 @@
 {
   "schema": 1,
-  "generatedAt": "2026-12-25T02:51:55.467Z",
-  "asOfDate": "2026-12-25",
+  "generatedAt": "2026-12-26T02:42:32.428Z",
+  "asOfDate": "2026-12-26",
   "fredAccess": "public-csv",
   "series": {
     "y2": {
@@ -2096,7 +2096,7 @@
           "value": 4.85
         }
       ],
-      "ageDays": 3
+      "ageDays": 4
     },
     "y5": {
       "value": 4.86,
@@ -4190,7 +4190,7 @@
           "value": 4.86
         }
       ],
-      "ageDays": 3
+      "ageDays": 4
     },
     "y10": {
       "value": 5.02,
@@ -6284,7 +6284,7 @@
           "value": 5.02
         }
       ],
-      "ageDays": 3
+      "ageDays": 4
     },
     "y30": {
       "value": 5.41,
@@ -8378,7 +8378,7 @@
           "value": 5.41
         }
       ],
-      "ageDays": 3
+      "ageDays": 4
     },
     "y3m": {
       "value": 4.45,
@@ -8552,7 +8552,7 @@
           "value": 4.45
         }
       ],
-      "ageDays": 3
+      "ageDays": 4
     },
     "tips10y": {
       "value": 2.86,
@@ -10646,7 +10646,7 @@
           "value": 2.86
         }
       ],
-      "ageDays": 3
+      "ageDays": 4
     },
     "tips5y": {
       "value": 2.7,
@@ -10820,7 +10820,7 @@
           "value": 2.7
         }
       ],
-      "ageDays": 3
+      "ageDays": 4
     },
     "bei10y": {
       "value": 2.17,
@@ -12914,7 +12914,7 @@
           "value": 2.17
         }
       ],
-      "ageDays": 1
+      "ageDays": 2
     },
     "bei5y5y": {
       "value": 2.18,
@@ -15008,7 +15008,7 @@
           "value": 2.18
         }
       ],
-      "ageDays": 1
+      "ageDays": 2
     },
     "effr": {
       "value": 4.14,
@@ -15182,7 +15182,7 @@
           "value": 4.14
         }
       ],
-      "ageDays": 3
+      "ageDays": 4
     },
     "iorb": {
       "value": 4.15,
@@ -15356,7 +15356,7 @@
           "value": 4.15
         }
       ],
-      "ageDays": -3
+      "ageDays": -2
     },
     "kimWright10y": {
       "value": 87.79,
@@ -17450,7 +17450,7 @@
           "value": 87.79
         }
       ],
-      "ageDays": 7
+      "ageDays": 8
     },
     "reserves": {
       "value": 2.9957,
@@ -17624,7 +17624,7 @@
           "value": 2.9957
         }
       ],
-      "ageDays": 9
+      "ageDays": 10
     },
     "tga": {
       "value": 849.676,
@@ -17798,7 +17798,7 @@
           "value": 849.676
         }
       ],
-      "ageDays": 9
+      "ageDays": 10
     },
     "onRrp": {
       "value": 0.85,
@@ -17972,7 +17972,7 @@
           "value": 0.85
         }
       ],
-      "ageDays": 1
+      "ageDays": 2
     },
     "igOas": {
       "value": 96,
@@ -18146,7 +18146,7 @@
           "value": 96
         }
       ],
-      "ageDays": 2
+      "ageDays": 3
     },
     "hyOas": {
       "value": 355,
@@ -18320,7 +18320,7 @@
           "value": 355
         }
       ],
-      "ageDays": 2
+      "ageDays": 3
     },
     "bbOas": {
       "value": 208,
@@ -18494,7 +18494,7 @@
           "value": 208
         }
       ],
-      "ageDays": 2
+      "ageDays": 3
     },
     "cccOas": {
       "value": 1332,
@@ -18668,7 +18668,7 @@
           "value": 1332
         }
       ],
-      "ageDays": 2
+      "ageDays": 3
     },
     "igYield": {
       "value": 5.97,
@@ -18842,7 +18842,7 @@
           "value": 5.97
         }
       ],
-      "ageDays": 2
+      "ageDays": 3
     },
     "hyYield": {
       "value": 8.39,
@@ -19016,7 +19016,7 @@
           "value": 8.39
         }
       ],
-      "ageDays": 2
+      "ageDays": 3
     },
     "mortgage30y": {
       "value": 7.21,
@@ -19190,7 +19190,7 @@
           "value": 7.21
         }
       ],
-      "ageDays": 1
+      "ageDays": 2
     },
     "vix": {
       "value": 15.68,
@@ -19364,7 +19364,7 @@
           "value": 15.68
         }
       ],
-      "ageDays": 2
+      "ageDays": 3
     },
     "corePceIndex": {
       "value": 131.71,
@@ -19538,7 +19538,7 @@
           "value": 131.71
         }
       ],
-      "ageDays": 54
+      "ageDays": 55
     },
     "coreCpiIndex": {
       "value": 340.732,
@@ -19712,7 +19712,7 @@
           "value": 340.732
         }
       ],
-      "ageDays": 54
+      "ageDays": 55
     },
     "payrolls": {
       "value": 159209,
@@ -19886,7 +19886,7 @@
           "value": 159209
         }
       ],
-      "ageDays": 54
+      "ageDays": 55
     },
     "unemployment": {
       "value": 4,
@@ -20060,7 +20060,7 @@
           "value": 4
         }
       ],
-      "ageDays": 54
+      "ageDays": 55
     },
     "sahm": {
       "value": -0.03,
@@ -20234,7 +20234,7 @@
           "value": -0.03
         }
       ],
-      "ageDays": 54
+      "ageDays": 55
     },
     "claims4wk": {
       "value": 184500,
@@ -20408,7 +20408,7 @@
           "value": 184500
         }
       ],
-      "ageDays": 6
+      "ageDays": 7
     },
     "wti": {
       "value": 86.64,
@@ -20582,7 +20582,7 @@
           "value": 86.64
         }
       ],
-      "ageDays": 3
+      "ageDays": 4
     },
     "nominalGdp": {
       "value": 33.0678,
@@ -20656,7 +20656,7 @@
           "value": 33.0678
         }
       ],
-      "ageDays": 177
+      "ageDays": 178
     },
     "netInterestAnnual": {
       "value": 1.3288,
@@ -20730,7 +20730,7 @@
           "value": 1.3288
         }
       ],
-      "ageDays": 177
+      "ageDays": 178
     },
     "usdjpy": {
       "value": 161.67,
@@ -20904,7 +20904,7 @@
           "value": 161.67
         }
       ],
-      "ageDays": 7
+      "ageDays": 8
     },
     "sofr": {
       "value": 4.19,
@@ -20915,7 +20915,7 @@
       "tag": "D",
       "staleAfterDays": 4,
       "label": "SOFR",
-      "ageDays": 2
+      "ageDays": 3
     },
     "sofrP99": {
       "value": 4.27,
@@ -20926,7 +20926,7 @@
       "tag": "D",
       "staleAfterDays": 4,
       "label": "SOFR 99th percentile",
-      "ageDays": 2
+      "ageDays": 3
     },
     "sofrP1": {
       "value": 4.12,
@@ -20937,7 +20937,7 @@
       "tag": "D",
       "staleAfterDays": 4,
       "label": "SOFR 1st percentile",
-      "ageDays": 2
+      "ageDays": 3
     },
     "sofrVolume": {
       "value": 3241,
@@ -20948,7 +20948,7 @@
       "tag": "D",
       "staleAfterDays": 4,
       "label": "SOFR volume",
-      "ageDays": 2
+      "ageDays": 3
     },
     "tgcr": {
       "value": 4.17,
@@ -20959,7 +20959,7 @@
       "tag": "D",
       "staleAfterDays": 4,
       "label": "TGCR",
-      "ageDays": 2
+      "ageDays": 3
     },
     "bgcr": {
       "value": 4.17,
@@ -20970,7 +20970,7 @@
       "tag": "D",
       "staleAfterDays": 4,
       "label": "BGCR",
-      "ageDays": 2
+      "ageDays": 3
     },
     "debtHeldByPublic": {
       "value": 33.0537,
@@ -20981,7 +20981,7 @@
       "tag": "D",
       "staleAfterDays": 5,
       "label": "Debt held by the public",
-      "ageDays": 2
+      "ageDays": 3
     },
     "tgaDaily": {
       "value": 872.52,
@@ -20992,7 +20992,7 @@
       "tag": "D",
       "staleAfterDays": 5,
       "label": "TGA closing balance (daily)",
-      "ageDays": 2
+      "ageDays": 3
     },
     "corePce3mSaar": {
       "value": 3.7098,
@@ -21003,7 +21003,7 @@
       "staleAfterDays": 75,
       "periodDated": true,
       "label": "Core PCE 3m annualised",
-      "ageDays": 54
+      "ageDays": 55
     },
     "corePceYoY": {
       "value": 3.4131,
@@ -21014,7 +21014,7 @@
       "staleAfterDays": 75,
       "periodDated": true,
       "label": "Core PCE y/y",
-      "ageDays": 54
+      "ageDays": 55
     },
     "nfpChange": {
       "value": -6,
@@ -21025,7 +21025,7 @@
       "staleAfterDays": 70,
       "periodDated": true,
       "label": "Monthly payroll change",
-      "ageDays": 54
+      "ageDays": 55
     },
     "nfp3mAvg": {
       "value": 47,
@@ -21036,7 +21036,7 @@
       "staleAfterDays": 70,
       "periodDated": true,
       "label": "Payroll change, 3m average",
-      "ageDays": 54
+      "ageDays": 55
     },
     "nominalGrowthYoY": {
       "value": 6.0528,
@@ -21047,7 +21047,7 @@
       "staleAfterDays": 220,
       "periodDated": true,
       "label": "Nominal GDP growth y/y",
-      "ageDays": 177
+      "ageDays": 178
     },
     "effectiveDebtRate": {
       "value": 4.0201,
@@ -21058,7 +21058,7 @@
       "staleAfterDays": 220,
       "periodDated": true,
       "label": "Effective rate on debt held by the public",
-      "ageDays": 177
+      "ageDays": 178
     },
     "sofrMinusIorb": {
       "value": 4,
@@ -21069,7 +21069,7 @@
       "staleAfterDays": 4,
       "periodDated": false,
       "label": "SOFR less IORB",
-      "ageDays": 2
+      "ageDays": 3
     },
     "sofrTailWidth": {
       "value": 8,
@@ -21080,7 +21080,7 @@
       "staleAfterDays": 4,
       "periodDated": false,
       "label": "SOFR 99th percentile less median",
-      "ageDays": 2
+      "ageDays": 3
     },
     "cccMinusBb": {
       "value": 1124,
@@ -21091,7 +21091,7 @@
       "staleAfterDays": 4,
       "periodDated": false,
       "label": "CCC minus BB OAS",
-      "ageDays": 2
+      "ageDays": 3
     },
     "realPolicyRate": {
       "value": 0.7269,
@@ -21102,7 +21102,7 @@
       "staleAfterDays": 75,
       "periodDated": true,
       "label": "Real fed funds (EFFR less core PCE y/y)",
-      "ageDays": 3
+      "ageDays": 4
     }
   },
   "auctions": [],
@@ -21724,5 +21724,18 @@
     }
   ],
   "notes": [],
-  "stale": []
+  "stale": [
+    {
+      "key": "kimWright10y",
+      "ageDays": 8,
+      "limit": 7,
+      "periodDated": false
+    },
+    {
+      "key": "usdjpy",
+      "ageDays": 8,
+      "limit": 7,
+      "periodDated": false
+    }
+  ]
 }
